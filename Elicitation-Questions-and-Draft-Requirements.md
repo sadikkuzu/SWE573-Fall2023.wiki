@@ -40,3 +40,9 @@
 
 ![image](https://github.com/sadikkuzu/SWE573-Fall2023/assets/23168063/341d6ce8-4d4e-44c8-b4cc-a58296eb39e8)
 
+![image](https://github.com/sadikkuzu/SWE573-Fall2023/assets/23168063/5528161a-2e1b-422c-8556-1771e435267f)
+
+![image](https://github.com/sadikkuzu/SWE573-Fall2023/assets/23168063/08ec9138-a205-4117-b0de-9a51b7e12ac3)
+
+![image](https://github.com/sadikkuzu/SWE573-Fall2023/assets/23168063/cb013659-fcd9-470a-a656-9013c51aedd0)
+
