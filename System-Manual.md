@@ -28,3 +28,45 @@ make compose-up
 #### System Design
 
 ![system-design](https://github.com/sadikkuzu/SWE573-Fall2023/assets/23168063/fab238c9-a03d-4fce-9fef-f27660f82cde)
+
+#### UML Diagram
+
+```
++------------------------------------+
+|               AbstractUser         |
+|------------------------------------|
+| - id: int                          |
+| - username: str                    |
+| - password: str                    |
+| - email: str                       |
+| - created_at: DateTime             |
+|------------------------------------|
+| + __str__(): str                   |
++------------------------------------+
+                |
+                |
+                v
++-------------------------+     +-------------------------+     +-------------------------+
+|           User          |     |         Recipe          |     |       Ingredient        |
+|-------------------------|     |-------------------------|     |-------------------------|
+| - id: int               |     | - id: int               |     | - id: int               |
+| - username: str         |     | - name: str             |     | - name: str             |
+| - password: str         |     | - owner: User           |     | - amount: str (opt)     |
+| - email: str            |     | - created_at: DateTime  |     | - unit: str (opt)       |
+| - created_at: DateTime  |     | - image: ImageField     |     | - recipe: Recipe        |
+|-------------------------|     | - description: str      |     |-------------------------|
+| + __str__(): str        |     | + __str__(): str        |     | + __str__(): str        |
++-------------------------+     +-------------------------+     +-------------------------+
+                |                                   |
+                |                                   |
+                v                                   |
++-------------------------+     +-------------------------+
+|        Direction        |     |          Image          |
+|-------------------------|     |-------------------------|
+| - id: int               |     | - id: int               |
+| - content: str          |     | - image: ImageField     |
+| - recipe: Recipe        |     |-------------------------|
+|-------------------------|     | + __str__(): str        |
+| + __str__(): str        |     +-------------------------+
++-------------------------+
+```
