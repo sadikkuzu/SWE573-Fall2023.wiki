@@ -18,3 +18,13 @@ cd SWE573-Fall2023
 make
 make compose-up
 ```
+
+### Deployment
+
+#### URL
+
+* http://167.71.42.242:3000/
+
+#### System Design
+
+![system-design](https://github.com/sadikkuzu/SWE573-Fall2023/assets/23168063/fab238c9-a03d-4fce-9fef-f27660f82cde)
