@@ -9,7 +9,7 @@ The followings are a list of functional and non-functional requirements that spe
 - **User:** Users registered on the system, with their personal profile page
 - **New User:** Users not registered on the system yet but willing to register
 - **Activity:** Likes, follows and comments
-- **Recipe:** A post made on the system that recounts a specific memory with time and location
+- **Recipe:** A post made on the system that have photo, description, ingredients and steps
 
 ---
 
